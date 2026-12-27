@@ -1,4 +1,6 @@
-# Isabella
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="Isabella — Chat, reasoning modes and spoken replies">
+</h1>
 
 <p align="center">
 

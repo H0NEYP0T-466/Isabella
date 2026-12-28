@@ -1,10 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc"><title id="title">Isabella</title><desc id="desc">An emerald voice ripple forms an open speech bubble in the dark, evoking text conversations and spoken replies.</desc>
-<defs><radialGradient id="bg" cx="76%" cy="50%" r="67%"><stop stop-color="#134938"/><stop offset=".51" stop-color="#092820"/><stop offset="1" stop-color="#040d0b"/></radialGradient><radialGradient id="halo"><stop stop-color="#67ffad" stop-opacity=".35"/><stop offset=".55" stop-color="#30c37a" stop-opacity=".12"/><stop offset="1" stop-color="#0aa46b" stop-opacity="0"/></radialGradient><linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c9ffe0"/><stop offset=".35" stop-color="#77ffc2"/><stop offset=".63" stop-color="#1cbe7b"/><stop offset="1" stop-color="#1b7e5f"/></linearGradient><linearGradient id="wave"><stop stop-color="#378f67"/><stop offset=".28" stop-color="#9bffb9"/><stop offset=".55" stop-color="#ddfff0"/><stop offset=".84" stop-color="#5df0a4"/><stop offset="1" stop-color="#2b956e"/></linearGradient><pattern id="scan" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0h8" stroke="#44ae75" stroke-opacity=".07"/></pattern><clipPath id="r"><rect width="1200" height="320" rx="20"/></clipPath></defs>
-<g clip-path="url(#r)"><rect width="1200" height="320" fill="url(#bg)"/><rect width="1200" height="320" fill="url(#scan)"/><ellipse cx="889" cy="160" rx="330" ry="210" fill="url(#halo)"/>
-<g fill="none" stroke="#49ce95"><ellipse cx="899" cy="158" rx="239" ry="125" opacity=".12"/><ellipse cx="899" cy="158" rx="215" ry="108" opacity=".18"/><ellipse cx="899" cy="158" rx="191" ry="93" opacity=".26" stroke-dasharray="4 6"/></g>
-<path d="M814 226c-97-20-140-90-95-145 39-48 143-66 242-43 92 21 142 75 111 128-29 48-106 77-192 74l-62 38 13-43Z" fill="#081d15" stroke="#1a8259" stroke-width="14" stroke-opacity=".33"/>
-<path d="M814 226c-97-20-140-90-95-145 39-48 143-66 242-43 92 21 142 75 111 128-29 48-106 77-192 74l-62 38 13-43Z" fill="#0b2b20" fill-opacity=".57" stroke="url(#rim)" stroke-width="4"/>
-<path d="M738 98c43-50 137-64 218-43" stroke="#b4ffd2" stroke-width="2" opacity=".65" fill="none" stroke-linecap="round"/>
-<g stroke="url(#wave)" stroke-linecap="round" fill="none"><path d="M754 144h21l11-13 14 27 13-43 17 66 20-91 18 111 19-122 18 138 21-112 15 78 18-69 15 42 15-20 13 8h28" stroke-width="19" opacity=".13"/><path d="M754 144h21l11-13 14 27 13-43 17 66 20-91 18 111 19-122 18 138 21-112 15 78 18-69 15 42 15-20 13 8h28" stroke-width="8" opacity=".28"/><path d="M754 144h21l11-13 14 27 13-43 17 66 20-91 18 111 19-122 18 138 21-112 15 78 18-69 15 42 15-20 13 8h28" stroke-width="3.5"/></g>
-<circle cx="1059" cy="56" r="3.5" fill="#d1ffe3"/><circle cx="708" cy="238" r="3" fill="#8ce7ae"/><path d="M1096 225h12m-6-6v12" stroke="#80edac" stroke-width="2"/>
-<g font-family="monospace"><text x="52" y="177" font-size="92" font-weight="bold" letter-spacing="-6" fill="#c9ffda">Isabella<tspan fill="#60ca8d">_</tspan></text><text x="61" y="225" font-size="25" fill="#b9d8c6">Conversation, reasoning and voice.</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Isabella</title>
+  <desc id="d">A green terminal prompt and a smiling speech bubble turning into a voice waveform.</desc>
+  <defs>
+    <pattern id="crt" width="8" height="6" patternUnits="userSpaceOnUse">
+      <path stroke="#69ffae" opacity=".08" d="M0 0h8"/>
+    </pattern>
+  </defs>
+  <path fill="#050e0b" d="M0 0h1200v300H0z"/>
+  <g font-family="monospace" fill="#76ffad">
+    <text x="53" y="160" font-size="96" font-weight="bold">&gt; Isabella</text>
+    <path d="M643 148h48v13h-48z"/>
+    <text x="62" y="220" font-size="29" fill="#d2f5dc">Terminal chat with spoken replies</text>
+  </g>
+  <path fill="#76ffad" d="M800 57h113q24 0 24 24v94q0 24-24 24h-59l-48 43v-43h-6q-24 0-24-24V81q0-24 24-24"/>
+  <path stroke="#061912" stroke-width="13" d="M821 96v29m70-29v29m-60 23v13h50v-13" fill="none"/>
+  <path fill="none" stroke="#76ffad" stroke-linecap="round" stroke-width="11" d="M966 124v12m21-30v48m21-75v102m21-74v46m21-24v2m21-34v66m21-105v144m21-111v78m21-54v30m21-20v10"/>
+  <path fill="url(#crt)" d="M0 0h1200v300H0z"/>
+</svg>
